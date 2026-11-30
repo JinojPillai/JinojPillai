@@ -52,7 +52,9 @@ Domains: automotive · industrial software · embedded systems and telecom · Io
 
 SAFe and Scrum Alliance certifications are not currently renewed.
 
-In progress: PMP (Project Management Professional) — training completed, preparing for the exam.
+Courses: Claude 101 and Claude Code 101 — Anthropic (Claude Academy), November 2026
+
+In progress: PMP (Project Management Professional) — training completed with Star Agile (October 2026), preparing for the exam.
 
 ## Education
 - Master of Computer Applications (MCA), Bharathidasan University, July 2004 – April 2007
