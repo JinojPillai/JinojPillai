@@ -66,7 +66,7 @@ English (fluent) · Swedish (A2/B1, intermediate) · Malayalam (native)
 ## What I'm exploring now
 - AI-assisted delivery: prototyping an assistant over Azure DevOps data and workflows (early stage)
 - Multi-agent delivery workflows: AI agents supporting requirements, architecture, coding and testing, with human approval gates (workshop/concept)
-- Workflow automation with n8n: a personal job-search pipeline (JobTech API → AI scoring → tailored documents in Google Drive)
+- Workflow automation with n8n, self-hosted on PikaPods: a job-search pipeline (JobTech API → AI scoring → tailored documents in Google Drive) and a Swedish vocabulary pipeline (iPhone Shortcuts and a web form → AI word extraction → Google Sheet that feeds my practice app)
 - Python and generative AI fundamentals
 
 ## Tools
